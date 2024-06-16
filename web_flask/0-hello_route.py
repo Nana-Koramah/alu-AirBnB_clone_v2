@@ -4,6 +4,8 @@ start Flask application
 """
 
 from flask import Flask
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 
